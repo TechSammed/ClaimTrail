@@ -15,7 +15,7 @@ claims, decides which cuts are fair and which are worth an appeal, and fills in 
 | Correct on the 30 sample claims | depends on the clerk | **30 / 30** |
 | Unfair cuts found | whatever someone noticed | **5 of 5, ₹1,99,800**, each with a drafted appeal letter |
 
-New to the project? Read **[docs/SOLUTION.md](docs/SOLUTION.md)** first: what an FDE is, the problem, and the solution
+New to the project? Read **[docs/SOLUTION.md](docs/SOLUTION.md)** first: what  is the problem, and the solution
 in simple words. Then **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** explains every component.
 
 ## How it works

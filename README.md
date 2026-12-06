@@ -1,7 +1,6 @@
 # ClaimTrail: AI Claim Reconciliation for a Hospital
 *An FDE training project · Nirmaya Multispeciality Hospital (a fictional hospital with a real problem)*
 
-**Slides:** [hospital-insurance.netlify.app](https://hospital-insurance.netlify.app/#1)
 
 Insurers e-mail the hospital to say how galmuch they paid for each patient, and why they paid less. Every insurer writes
 those e-mails differently, so a clerk used to **read every letter and retype it** into the hospital's billing system
